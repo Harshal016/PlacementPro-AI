@@ -1,0 +1,67 @@
+*********
+Full Stack Developer (MERN Stack) - Job Description
+Job Overview
+We are looking for a skilled Full Stack Developer specializing in the MERN stack (MongoDB, Express.js, React.js, and Node.js) to join our team. You will be responsible for the end-to-end development of web applications, focusing on building scalable backend services and highly interactive user interfaces.
+
+Key Responsibilities
+
+Develop and maintain web applications using MongoDB, Express, React, and Node.js.
+
+Design and implement responsive, user-friendly front-end components.
+
+Build and manage secure, high-performance RESTful APIs and backend services.
+
+Design and optimize database schemas and queries in MongoDB.
+
+Integrate third-party services and APIs.
+
+Troubleshoot, debug, and upgrade existing software systems.
+
+Collaborate with designers and product managers to translate requirements into technical specifications.
+
+Write clean, maintainable, and well-documented code.
+
+Required Skills and Qualifications
+
+Proven experience as a Full Stack Developer or similar role.
+
+Deep knowledge of React.js and its core principles (Hooks, State Management, Context API).
+
+Proficiency in Node.js and Express for server-side logic.
+
+Strong experience with NoSQL databases, specifically MongoDB and Mongoose.
+
+Mastery of JavaScript (ES6+), HTML5, and CSS3.
+
+Experience with version control systems, such as Git.
+
+Understanding of authentication and authorization protocols (e.g., JWT, OAuth).
+
+Familiarity with front-end styling frameworks like Tailwind CSS or Bootstrap.
+
+Preferred Qualifications
+
+Experience with TypeScript.
+
+Knowledge of cloud platforms like AWS, Azure, or Google Cloud.
+
+Familiarity with Docker and containerization.
+
+Experience with CI/CD pipelines.
+
+Understanding of testing frameworks like Jest or Mocha.
+
+What We Offer
+
+Competitive salary and benefits.
+
+Opportunity to work on innovative projects from the ground up.
+
+Collaborative and growth-oriented work environment.
+
+Flexible working arrangements.
+
+****
+
+Self Description : 
+I am a collaborative team player who enjoys participating in the entire product lifecycle—from initial brainstorming and wireframing to deployment and maintenance. I am passionate about leveraging modern technology to solve real-world problems and am committed to continuous learning in a fast-paced environment.

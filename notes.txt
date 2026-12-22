@@ -1,0 +1,56 @@
+Project: PlacementPro AI
+
+Features to complete
+1. Profile page buildout and connect to /api/profile
+2. Interview report generation end-to-end
+3. Link InterviewReport → MockInterview flow
+4. Resume analysis and AI prompt handling
+
+Backend interview report flow
+- POST /api/interview/ : upload resume + selfDescription + jobDescription -> generate report
+- GET /api/interview/report/:interviewId : fetch a single interview report
+- GET /api/interview/ : fetch all reports for logged-in user
+- POST /api/interview/schedule/:reportId : schedule mock interview questions from report
+- POST /api/interview/start/:interviewId : start interview session and get first question
+- POST /api/interview/answer/:interviewId : submit answer and progress interview
+- POST /api/interview/speech-to-text : convert recorded audio to text
+
+Important app areas
+- Auth: register/login/logout with JWT and protected routes
+- Profile: get/update user profile, change password, preferences
+- Interview AI: report generation, skill gaps, preparation plan, feedback
+- Mock interview: question-by-question session, status tracking, feedback storage
+- Admin: manage questions, companies, experiences
+
+Tech stack
+- Backend: Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Multer
+- AI: OpenAI/GROQ-style model, Deepgram speech transcription, pdf-parse resume extraction
+- Frontend: React 19, Vite, React Router v7, Tailwind CSS, Axios
+- UI: Radix + custom components; audio recording + text transcription
+
+Priority fixes before interview
+- Finish profile page and make sure /api/profile is wired correctly
+- Ensure interview report generation form submits file + text correctly
+- Fix routing from generated report to mock interview pages
+- Handle already-completed or returned interview sessions in Interview.jsx
+- Validate AI output parsing and display feedback gracefully
+- Check auth token handling and protected Axios requests
+
+Interview prep question list
+- What is the overall architecture of the backend and frontend?
+- How is the interview report generated from resume, self-description, and job description?
+- Why choose MongoDB and Mongoose for this application?
+- How does JWT authentication work in this project?
+- What is the flow of a mock interview session in the database?
+- How do you handle file uploads and PDF extraction for resumes?
+- How does speech-to-text integration work for answer recording?
+- What are the main features of the interview report JSON schema?
+- How do you prevent AI from returning invalid JSON?
+- How would you improve the current system if you had more time?
+
+What to highlight in interview
+- AI-powered interview report + personalized practice is the app's core value
+- End-to-end flow: resume -> report -> schedule interview -> answer questions -> receive feedback
+- Use of modern stack: React + Vite on frontend; Express + MongoDB on backend
+- Strong analytics / experience tracking and admin management capability
+- Focus on user experience: protected routes, voice answer capture, report generation
